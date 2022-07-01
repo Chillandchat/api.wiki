@@ -5,7 +5,7 @@ Welcome to the Chill&chat API documentation, This documentation will have the in
 
 ### Contents 
 - [Login endpoint](https://github.com/Chillandchat/api/wiki/Login-endpoint)
-- [Block user endpoint](https://github.com/Chillandchat/api/blob/master/docs.md#block-user-endpoint)
+- [Block user endpoint](https://github.com/Chillandchat/api/wiki/Block-user-endpoint)
 - [Create room endpoint](https://github.com/Chillandchat/api/blob/master/docs.md#create-room-endpoint)
 - [Get all rooms endpoint](https://github.com/Chillandchat/api/blob/master/docs.md#get-all-room-endpoint)
 - [Get messages endpoint](https://github.com/Chillandchat/api/blob/master/docs.md#get-message-endpoint)
