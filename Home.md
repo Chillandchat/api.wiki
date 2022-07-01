@@ -6,14 +6,14 @@ Welcome to the Chill&chat API documentation, This documentation will have the in
 ### Contents 
 - [Login endpoint](https://github.com/Chillandchat/api/wiki/Login-endpoint)
 - [Block user endpoint](https://github.com/Chillandchat/api/wiki/Block-user-endpoint)
-- [Create room endpoint](https://github.com/Chillandchat/api/blob/master/docs.md#create-room-endpoint)
-- [Get all rooms endpoint](https://github.com/Chillandchat/api/blob/master/docs.md#get-all-room-endpoint)
-- [Get messages endpoint](https://github.com/Chillandchat/api/blob/master/docs.md#get-message-endpoint)
-- [Get user info endpoint](https://github.com/Chillandchat/api/blob/master/docs.md#get-user-info-endpoint)
-- [Get users info endpoint(Deprecated)](https://github.com/Chillandchat/api/blob/master/docs.md#get-users-endpointdeprecated)
-- [Join room endpoint](https://github.com/Chillandchat/api/blob/master/docs.md#join-room-endpoint)
-- [Signup endpoint](https://github.com/Chillandchat/api/blob/master/docs.md#signup-endpoint)
-- [Report room endpoint](https://github.com/Chillandchat/api/blob/master/docs.md#report-room-endpoint)
+- [Create room endpoint](https://github.com/Chillandchat/api/wiki/Create-room-endpoint)
+- [Get all rooms endpoint](https://github.com/Chillandchat/api/wiki/Get-all-room-endpoint)
+- [Get messages endpoint](https://github.com/Chillandchat/api/wiki/Get-message-endpoint)
+- [Get user info endpoint](https://github.com/Chillandchat/api/wiki/Get-user-info-endpoint)
+- [Get users info endpoint(Deprecated)](https://github.com/Chillandchat/api/wiki/Get-users-endpoint(Deprecated))
+- [Join room endpoint](https://github.com/Chillandchat/api/wiki/Join-room-endpoint)
+- [Signup endpoint](https://github.com/Chillandchat/api/wiki/Signup-endpoint)
+- [Report room endpoint](https://github.com/Chillandchat/api/wiki/Report-room-endpoint)
 
 ### Using the documentation 
 This documentation can be used to get all the API information to be used in your programs. Every endpoint will have an example code snippet, you are welcome to copy and paste it into your program. Furthermore, the example snippets are written in Javascript and will be using the fetch/post functions to send requests to the server.
