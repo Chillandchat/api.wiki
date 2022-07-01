@@ -4,8 +4,7 @@
 Welcome to the Chill&chat API documentation, This documentation will have the information about the API endpoints and how to call each of the endpoints using Javascript. You may use the index below to navigate the documentation.
 
 ### Contents 
-- [Using the documentation](https://github.com/Chillandchat/api/blob/master/docs.md#using-the-documentation)
-- [Login endpoint](https://github.com/Chillandchat/api/blob/master/docs.md#login-endpoint)
+- [Login endpoint](https://github.com/Chillandchat/api/wiki/Login-endpoint)
 - [Block user endpoint](https://github.com/Chillandchat/api/blob/master/docs.md#block-user-endpoint)
 - [Create room endpoint](https://github.com/Chillandchat/api/blob/master/docs.md#create-room-endpoint)
 - [Get all roms endpoint](https://github.com/Chillandchat/api/blob/master/docs.md#get-all-room-endpoint)
