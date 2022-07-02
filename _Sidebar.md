@@ -1,5 +1,5 @@
 ## Contents 
-
+- [Home](https://github.com/Chillandchat/api/wiki)
 - [Login endpoint](https://github.com/Chillandchat/api/wiki/Login-endpoint)
 - [Block user endpoint](https://github.com/Chillandchat/api/wiki/Block-user-endpoint)
 - [Create room endpoint](https://github.com/Chillandchat/api/wiki/Create-room-endpoint)
