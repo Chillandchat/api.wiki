@@ -1,7 +1,7 @@
 <p align="center"><img src="https://github.com/Chillandchat/api/blob/master/logo.svg/" width="200"/></p>
 
 ## Introduction 
-Welcome to the Chill&chat API documentation, This documentation will have the information about the API endpoints and how to call each of the endpoints using Javascript. You may use the index below to navigate the documentation.
+Welcome to the Chill&chat API documentation, This documentation will have the information about the API endpoints and how to call each of the endpoints using Javascript. You may use the index below to navigate the documentation. After every major release the documentation will be updated to the latest version.
 
 ### Contents 
 - [Login endpoint](https://github.com/Chillandchat/api/wiki/Login-endpoint)
