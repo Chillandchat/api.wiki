@@ -15,6 +15,9 @@ Welcome to the Chill&chat API documentation, This documentation will have the in
 - [Signup endpoint](https://github.com/Chillandchat/api/wiki/Signup-endpoint)
 - [Report room endpoint](https://github.com/Chillandchat/api/wiki/Report-room-endpoint)
 
+### Required knowledge
+To read this documentation comfortably, we expect you to know how to read English; Programming concepts like Backend, frontend, API and some technical words on backend programming. 
+
 ### Using the documentation 
 This documentation can be used to get all the API information to be used in your programs. Every endpoint will have an example code snippet, you are welcome to copy and paste it into your program. Furthermore, the example snippets are written in Javascript and will be using the fetch/post functions to send requests to the server.
 
