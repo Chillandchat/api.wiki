@@ -17,3 +17,6 @@ Welcome to the Chill&chat API documentation, This documentation will have the in
 
 ### Using the documentation 
 This documentation can be used to get all the API information to be used in your programs. Every endpoint will have an example code snippet, you are welcome to copy and paste it into your program. Furthermore, the example snippets are written in Javascript and will be using the fetch/post functions to send requests to the server.
+
+### Contribution
+We would love for you to contribute to the Chill&chat API or the documentation, to contribute please submit a pull request or an issue.
