@@ -11,3 +11,4 @@
 - [Signup endpoint](https://github.com/Chillandchat/api/wiki/Signup-endpoint)
 - [Report room endpoint](https://github.com/Chillandchat/api/wiki/Report-room-endpoint)
 - [Chill&chat websockets](https://github.com/Chillandchat/api/wiki/Chill&chat-websockets)
+- [Message socket](https://github.com/Chillandchat/api/wiki/Message-socket)
