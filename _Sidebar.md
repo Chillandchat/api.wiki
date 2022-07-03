@@ -13,3 +13,4 @@
 - [Chill&chat websockets](https://github.com/Chillandchat/api/wiki/Chill&chat-websockets)
 - [Message socket](https://github.com/Chillandchat/api/wiki/Message-socket)
 - [Keyboard socket](https://github.com/Chillandchat/api/wiki/Keyboard-socket)
+- [Final words&thoughts](https://github.com/Chillandchat/api/wiki/Final-word&thoughts)
