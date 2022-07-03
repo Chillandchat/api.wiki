@@ -1,0 +1,1 @@
+<p align="center"><img src="https://github.com/Chillandchat/api/blob/master/logo.svg/" width="120"/></p>
