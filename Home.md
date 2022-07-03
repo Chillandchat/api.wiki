@@ -17,7 +17,7 @@ Welcome to the Chill&chat API documentation, This documentation will have the in
 - [Chill&chat websockets](https://github.com/Chillandchat/api/wiki/Chill&chat-websockets)
 - [Message socket](https://github.com/Chillandchat/api/wiki/Message-socket)
 - [Keyboard socket](https://github.com/Chillandchat/api/wiki/Keyboard-socket)
-
+- [Final words&thoughts](https://github.com/Chillandchat/api/wiki/Final-word&thoughts)
 ### Required knowledge
 To read this documentation comfortably, we expect you to know how to read English; Programming concepts like Backend, frontend, API and some technical words on backend programming. 
 
