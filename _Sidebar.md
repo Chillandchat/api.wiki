@@ -15,3 +15,4 @@
 - [Message socket](https://github.com/Chillandchat/api/wiki/Message-socket)
 - [Keyboard socket](https://github.com/Chillandchat/api/wiki/Keyboard-socket)
 - [Final words&thoughts](https://github.com/Chillandchat/api/wiki/Final-word&thoughts)
+- [Run API](https://github.com/Chillandchat/api/wiki/Run-API)
