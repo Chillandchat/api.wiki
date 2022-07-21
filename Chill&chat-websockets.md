@@ -3,3 +3,4 @@ A chat app cannot just have an API without a websocket, right?? So we implemente
 
 - [Message socket](https://github.com/Chillandchat/api/wiki/Message-socket)
 - [Keyboard socket](https://github.com/Chillandchat/api/wiki/Keyboard-socket)
+- [Delete message socket](https://github.com/Chillandchat/api/wiki/Delete-message-socket)
