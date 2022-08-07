@@ -16,6 +16,7 @@ Welcome to the Chill&chat API documentation, This documentation will have the in
 - [Report room endpoint](https://github.com/Chillandchat/api/wiki/Report-room-endpoint)
 - [Remove room endpoint](https://github.com/Chillandchat/api/wiki/Remove-room-endpoint)
 - [Update description endpoint](https://github.com/Chillandchat/api/wiki/Update-description-endpoint)
+- [Follow user endpoint](https://github.com/Chillandchat/api/wiki/Follow-endpoint)
 - [Chill&chat websockets](https://github.com/Chillandchat/api/wiki/Chill&chat-websockets)
 - [Message socket](https://github.com/Chillandchat/api/wiki/Message-socket)
 - [Keyboard socket](https://github.com/Chillandchat/api/wiki/Keyboard-socket)
