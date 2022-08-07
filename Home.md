@@ -21,6 +21,7 @@ Welcome to the Chill&chat API documentation, This documentation will have the in
 - [Keyboard socket](https://github.com/Chillandchat/api/wiki/Keyboard-socket)
 - [Delete message socket](https://github.com/Chillandchat/api/wiki/Delete-message-socket)
 - [Final words&thoughts](https://github.com/Chillandchat/api/wiki/Final-word&thoughts)
+- [Run API](https://github.com/Chillandchat/api/wiki/Run-API)
 
 ### Required knowledge
 To read this documentation comfortably, we expect you to know how to read English; Programming concepts like Backend, frontend, API and some technical words on backend programming. 
