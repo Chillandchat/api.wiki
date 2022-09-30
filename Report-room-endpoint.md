@@ -5,7 +5,9 @@ This is the report room endpoint, this endpoint will report by emailing me the p
 ```js
 
 post("http://<URL>/api/report-room?key=<YOUR_API_KEY>", {
-    room: "<ROOM_ID>"
+    room: "<ROOM_ID>",
+    message: "<MESSAGE>",
+    user: "<USER>"
 }).then((res) => {
     console.log(res);
 }).catch((err) => {
