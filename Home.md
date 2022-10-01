@@ -11,6 +11,7 @@ Welcome to the Chill&chat API documentation, This documentation will have the in
 - [Get messages endpoint](https://github.com/Chillandchat/api/wiki/Get-message-endpoint)
 - [Get user info endpoint](https://github.com/Chillandchat/api/wiki/Get-user-info-endpoint)
 - [Get users info endpoint(Deprecated)](https://github.com/Chillandchat/api/wiki/Get-users-endpoint(Deprecated))
+- [Get key endpoint](https://github.com/Chillandchat/api/wiki/Get-key-endpoint)
 - [Join room endpoint](https://github.com/Chillandchat/api/wiki/Join-room-endpoint)
 - [Signup endpoint](https://github.com/Chillandchat/api/wiki/Signup-endpoint)
 - [Report room endpoint](https://github.com/Chillandchat/api/wiki/Report-room-endpoint)
