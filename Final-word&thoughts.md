@@ -16,4 +16,5 @@ Jonathan yao
 Thanks to Jonathan yao for helping me with this documentation and Brianna cheng for designing the Chill&chat logo.
 
 Copyright (C) 2022 Alvin cheng
+
 Copyright (C) 2022 Brianna cheng
