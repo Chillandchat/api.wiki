@@ -5,7 +5,7 @@ This is the upload content endpoint, this endpoint will upload the content to th
 The content must be encoded in a base-64 format to be able to be uploaded to Chill&chat, please see ```https://en.wikipedia.org/wiki/Base64``` for more information.
 
 ### Example
-```
+```js
 post("http://<URL>/api/upload-content?key=<YOUR_API_KEY>", {
   id: "<ID>",
   user: "<USER>",
@@ -20,9 +20,9 @@ post("http://<URL>/api/upload-content?key=<YOUR_API_KEY>", {
 
 ### Encoding files in base-64
 As the content argument for this endpoint requires that the image MUST be in a base-64 format, so here's how to encode it in node.js
-```
+```js
 import fs from "fs";
 
 const encoded = fs.readFileSync("<FILE>", "base-64");
 ```
-You can check https://nodejs.org/api/fs.html#fsreadfilesyncpath-options for more information on how to use it.
+You can check ```https://nodejs.org/api/fs.html#fsreadfilesyncpath-options``` for more information on how to use it.
