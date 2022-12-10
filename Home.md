@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/Chillandchat/api/blob/master/logo.svg/" width="200"/></p>
+<p align="center"><img src="https://github.com/Chillandchat/.github/blob/main/logo.svg" width="200"/></p>
 
 ## Introduction 
 Welcome to the Chill&chat API documentation, This documentation will have the information about the API endpoints and how to call each of the endpoints using Javascript. You may use the index below to navigate the documentation. After every major release the documentation will be updated to the latest version.
