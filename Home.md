@@ -8,6 +8,7 @@ Welcome to the Chill&chat API documentation, This documentation will have the in
 - [Block user endpoint](https://github.com/Chillandchat/api/wiki/Block-user-endpoint)
 - [Create room endpoint](https://github.com/Chillandchat/api/wiki/Create-room-endpoint)
 - [Get all rooms endpoint](https://github.com/Chillandchat/api/wiki/Get-all-room-endpoint)
+- [Get GIF endpoint](https://github.com/Chillandchat/api/wiki/Get-gif-endpoint)
 - [Get messages endpoint](https://github.com/Chillandchat/api/wiki/Get-message-endpoint)
 - [Get public rooms endpoint](https://github.com/Chillandchat/api/wiki/Get-public-rooms-endpoint)
 - [Get user info endpoint](https://github.com/Chillandchat/api/wiki/Get-user-info-endpoint)
