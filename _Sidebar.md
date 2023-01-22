@@ -3,6 +3,7 @@
 - [Login endpoint](https://github.com/Chillandchat/api/wiki/Login-endpoint)
 - [Block user endpoint](https://github.com/Chillandchat/api/wiki/Block-user-endpoint)
 - [Create room endpoint](https://github.com/Chillandchat/api/wiki/Create-room-endpoint)
+- [Delete user endpoint](https://github.com/Chillandchat/api/wiki/Delete-user-endpoint)
 - [Get all rooms endpoint](https://github.com/Chillandchat/api/wiki/Get-all-room-endpoint)
 - [Get GIF endpoint](https://github.com/Chillandchat/api/wiki/Get-gif-endpoint)
 - [Get messages endpoint](https://github.com/Chillandchat/api/wiki/Get-message-endpoint)
