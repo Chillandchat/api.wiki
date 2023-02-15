@@ -19,6 +19,7 @@
 - [Unfollow user endpoint](https://github.com/Chillandchat/api/wiki/Unfollow-user-endpoint)
 - [Update icon color endpoint](https://github.com/Chillandchat/api/wiki/Update-icon-color-endpoint)
 - [Upload content endpoint](https://github.com/Chillandchat/api/wiki/Upload-content-endpoint)
+- [Verify client endpoint](https://github.com/Chillandchat/api/wiki/Verify-client-endpoint)
 - [Chill&chat websockets](https://github.com/Chillandchat/api/wiki/Chill&chat-websockets)
 - [Message socket](https://github.com/Chillandchat/api/wiki/Message-socket)
 - [Keyboard socket](https://github.com/Chillandchat/api/wiki/Keyboard-socket)
