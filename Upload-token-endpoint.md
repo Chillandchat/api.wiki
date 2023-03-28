@@ -4,7 +4,7 @@ This is the upload token endpoint, this endpoint will basically update the datab
 Here is an example on how to call this endpoint.
 
 ### Example
-```
+```js
 post("http://<URL>/api/upload-token?key=<YOUR_API_KEY>", {
     user: "<USER>",
     token: "<TOKEN>"
