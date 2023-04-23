@@ -1,4 +1,5 @@
-## Contents 
+## Contents
+
 - [Home](https://github.com/Chillandchat/api/wiki)
 - [Login endpoint](https://github.com/Chillandchat/api/wiki/Login-endpoint)
 - [Block user endpoint](https://github.com/Chillandchat/api/wiki/Block-user-endpoint)
@@ -9,7 +10,7 @@
 - [Get messages endpoint](https://github.com/Chillandchat/api/wiki/Get-message-endpoint)
 - [Get public rooms endpoint](https://github.com/Chillandchat/api/wiki/Get-public-rooms-endpoint)
 - [Get user info endpoint](https://github.com/Chillandchat/api/wiki/Get-user-info-endpoint)
-- [Get users info endpoint(Deprecated)](https://github.com/Chillandchat/api/wiki/Get-users-endpoint(Deprecated))
+- [Get users info endpoint(Deprecated)](<https://github.com/Chillandchat/api/wiki/Get-users-endpoint(Deprecated)>)
 - [Join room endpoint](https://github.com/Chillandchat/api/wiki/Join-room-endpoint)
 - [Signup endpoint](https://github.com/Chillandchat/api/wiki/Signup-endpoint)
 - [Report room endpoint](https://github.com/Chillandchat/api/wiki/Report-room-endpoint)
