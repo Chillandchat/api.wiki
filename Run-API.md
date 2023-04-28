@@ -17,7 +17,7 @@ DATABASE_URI= # Replace with MongoDB database URI.
 PORT= # Replace with the 1. port number.
 API_EMAIL= # Replace with email
 API_EMAIL_PASS= # Replace with email password
-
+GIPHY_KEY= #replace with giphy key
 ```
 
 ### Build and run:
