@@ -1,3 +1,5 @@
+Not to be confused with Upload content endpoint(Non deprecated)
+
 ### Description
 
 This is the upload content endpoint, this endpoint will upload the content to the server. This endpoint will expect an 'id' argument for the id of the image, a 'type' argument for the type of the content (This MUST be either 'CHILL&CHAT_GIF' for a gif file type or 'CHILL&CHAT_IMG' for an image), a 'content' argument for the content to be uploaded and a 'user' argument for the user who sent the image. Furthermore, this endpoint will return a status of '401' on an invalid API key, '201' on success and '500' on an internal server error. The source code is located in `/src/endpoints/uploadContent.ts`.
