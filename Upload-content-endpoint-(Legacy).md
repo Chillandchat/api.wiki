@@ -1,4 +1,4 @@
-Not to be confused with Upload content endpoint(Non deprecated)
+Not to be confused with [Upload content endpoint (Non deprecated)](https://github.com/Chillandchat/api/wiki/Upload-content-endpoint) this endpoint is no longer supported and is only present for backwards compatibility.
 
 ### Description
 
